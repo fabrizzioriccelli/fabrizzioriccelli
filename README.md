@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Fabrizzio Riccelli. Design, data and artificial intelligence. São Paulo, Brazil." width="100%">
-</picture>
-
 **Data Analytics · Machine Learning · Artificial Intelligence · Business & Technology**
 
 A background in graphic design and more than three years of experience at Santander Brasil (2023–2026), across marketing, growth and digital performance, provide a business-oriented foundation for technology.
